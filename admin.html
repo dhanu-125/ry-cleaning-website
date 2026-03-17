@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+</head>
+
+<body>
+
+<h2>Admin Login</h2>
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+
+<div id="panel" style="display:none;">
+  <h2>Orders</h2>
+  <div id="orders"></div>
+</div>
+
+<script>
+function login() {
+  if(document.getElementById("user").value === "admin" &&
+     document.getElementById("pass").value === "1234") {
+
+    document.getElementById("panel").style.display = "block";
+    loadOrders();
+  } else {
+    alert("Wrong login");
+  }
+}
+
+function loadOrders() {
+  let orders = JSON.parse(localStorage.getItem("orders")) || "";
+  let html = "";
+
+  orders.forEach(o => {
+    html += `<p>${o.name} - ${o.phone} - ${o.service}</p>`;
+  });
+
+  document.getElementById("orders").innerHTML = html;
+}
+</script>
+
+</body>
+</html>

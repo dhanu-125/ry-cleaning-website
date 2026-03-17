@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Dry Cleaners</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h1>Premium Dry Cleaners</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#book">Book</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Fast • Clean • Professional</h2>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card">Dry Cleaning</div>
+    <div class="card">Laundry</div>
+    <div class="card">Ironing</div>
+    <div class="card">Pickup & Delivery</div>
+  </div>
+</section>
+
+<section id="book">
+  <h2>Book Service</h2>
+
+  <input id="name" placeholder="Name">
+  <input id="phone" placeholder="Phone">
+  <input id="service" placeholder="Service">
+
+  <button onclick="saveOrder()">Place Order</button>
+  <button onclick="payNow()">Pay Online</button>
+</section>
+
+<footer>
+  <p>© 2026 Premium Dry Cleaners</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
